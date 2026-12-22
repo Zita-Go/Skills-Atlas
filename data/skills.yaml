@@ -3715,6 +3715,18 @@
   sources:
   - 6missedcalls
   - digitalsamba
+- id: media--6-1--orkas-video-studio
+  skills:
+  - video-studio
+  group: Orkas VideoStudio：本地视频制作
+  group_en: 'Orkas VideoStudio: local video production'
+  category: media
+  subcategory: 6-1
+  chain: false
+  description: 让编码助手利用已有素材剪辑视频、添加字幕与动态图形，并导出经过检查的 MP4。
+  description_en: Use a coding agent to edit existing footage, add captions and motion graphics, and export a checked MP4.
+  sources:
+  - orkas-videostudio
 - id: startup-finance--10-1--252
   skills:
   - startup-context

@@ -2463,3 +2463,21 @@
   description: Callstack 的 agent skill 集：React Native / 移动端工程相关原创 skill。
   description_en: Callstack’s agent skills — original React Native / mobile-engineering skills.
   license: MIT
+- id: orkas-videostudio
+  author: Orkas-AI
+  repo: Orkas-VideoStudio
+  url: https://github.com/Orkas-AI/Orkas-VideoStudio
+  type: video-engine
+  skill_group_count: 1
+  default_branch: main
+  description: 面向编码助手的 MIT 许可本地视频制作工具。
+  description_en: An MIT-licensed local video production toolkit for coding agents.
+  license: MIT
+  doc_path: README.md
+  skill_docs:
+    video-studio: packages/skills/video-studio/SKILL.md
+  install_override:
+    command: npm install -g @orkas-ai/video-studio && ovs skills --install --target claude --scope repo
+    note: 在目标项目目录运行。使用其它编码助手时，选择 README 中对应的安装目标。生成新素材是可选项，服务商可能收费。
+    note_en: Run in the project directory. For other agents, choose the target in the official README. Optional generation
+      may incur provider charges.
