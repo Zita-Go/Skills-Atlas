@@ -13379,6 +13379,42 @@
               "when_to_use": "",
               "when_to_use_en": "",
               "py": "ben di shi pin jian ji  /  shi pin gong ju lian (FFmpeg / Remotion) Video Editing ffmpeg remotion moviepy playwright-recording "
+            },
+            {
+              "skills": [
+                "video-studio"
+              ],
+              "group": "Orkas VideoStudio：本地视频制作",
+              "group_en": "Orkas VideoStudio: local video production",
+              "chain": false,
+              "description": "让编码助手利用已有素材剪辑视频、添加字幕与动态图形，并导出经过检查的 MP4。",
+              "description_en": "Use a coding agent to edit existing footage, add captions and motion graphics, and export a checked MP4.",
+              "sources": [
+                {
+                  "name": "orkas-videostudio",
+                  "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+                  "stars": null,
+                  "last_commit": null,
+                  "type": "video-engine",
+                  "author": "Orkas-AI",
+                  "repo": "Orkas-VideoStudio",
+                  "default_branch": "main",
+                  "license": "MIT",
+                  "doc_path": "README.md",
+                  "install": {
+                    "command": "npm install -g @orkas-ai/video-studio && ovs skills --install --target claude --scope repo",
+                    "note": "在目标项目目录运行。使用其它编码助手时，选择 README 中对应的安装目标。生成新素材是可选项，服务商可能收费。",
+                    "kind": "override",
+                    "note_en": "Run in the project directory. For other agents, choose the target in the official README. Optional generation may incur provider charges."
+                  }
+                }
+              ],
+              "use_case": "",
+              "use_case_en": "",
+              "personas": [],
+              "when_to_use": "",
+              "when_to_use_en": "",
+              "py": "Orkas VideoStudio： ben di shi pin zhi zuo  video-studio "
             }
           ]
         },
@@ -27199,6 +27235,29 @@
         "alt": "git clone https://github.com/callstackincubator/agent-skills ~/.claude/skills/agent-skills"
       },
       "skill_docs": null,
+      "skill_licenses": null
+    },
+    "orkas-videostudio": {
+      "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+      "description": "面向编码助手的 MIT 许可本地视频制作工具。",
+      "description_en": "An MIT-licensed local video production toolkit for coding agents.",
+      "stars": null,
+      "last_commit": null,
+      "type": "video-engine",
+      "author": "Orkas-AI",
+      "repo": "Orkas-VideoStudio",
+      "default_branch": "main",
+      "license": "MIT",
+      "doc_path": "README.md",
+      "install": {
+        "command": "npm install -g @orkas-ai/video-studio && ovs skills --install --target claude --scope repo",
+        "note": "在目标项目目录运行。使用其它编码助手时，选择 README 中对应的安装目标。生成新素材是可选项，服务商可能收费。",
+        "kind": "override",
+        "note_en": "Run in the project directory. For other agents, choose the target in the official README. Optional generation may incur provider charges."
+      },
+      "skill_docs": {
+        "video-studio": "packages/skills/video-studio/SKILL.md"
+      },
       "skill_licenses": null
     }
   }
