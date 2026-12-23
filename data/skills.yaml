@@ -7330,3 +7330,19 @@
   description_en: Creates cross-platform SKILL.md agent skills from workflow descriptions, then validates, configures, exports, and migrates them.
   sources:
   - agent-skill-creator
+- id: medical-clinical--15-1--539
+  skills:
+  - lab-result-interpreter
+  - medical-qa-research
+  - nutrition-and-diet-planner
+  - maternal-and-family-wellness
+  - sea-multilingual-health-navigator
+  group: 临床参考 / 检验解读 / 多语导诊
+  group_en: Clinical Reference / Lab Interpretation / Multilingual Health Navigation
+  category: medical-clinical
+  subcategory: 15-1
+  chain: false
+  description: 检验报告结构化解读、循证医学文献问答、营养膳食规划、母婴家庭健康指导及东南亚 15 语种医疗导诊（配套零鉴权只读 MCP 与 60 款浏览器本地计算器；仅供教育参考）。
+  description_en: Structured lab-result interpretation, evidence-based medical Q&A, nutrition planning, maternal/family wellness, and 15-language SEA health navigation paired with a zero-auth read-only MCP server and 60 browser-private calculators (educational reference only).
+  sources:
+  - healthvietnam
