@@ -19894,6 +19894,45 @@
               "when_to_use": "",
               "when_to_use_en": "",
               "py": "lin chuang wen shu  /  jue ce zhi chi  /  shi yan fang an  clinical-reports clinical-decision-support treatment-plans clinical-trial-protocol-skill medical-imaging-review "
+            },
+            {
+              "skills": [
+                "lab-result-interpreter",
+                "medical-qa-research",
+                "nutrition-and-diet-planner",
+                "maternal-and-family-wellness",
+                "sea-multilingual-health-navigator"
+              ],
+              "group": "临床参考 / 检验解读 / 多语导诊",
+              "group_en": "Clinical Reference / Lab Interpretation / Multilingual Health Navigation",
+              "chain": false,
+              "description": "检验报告结构化解读、循证医学文献问答、营养膳食规划、母婴家庭健康指导及东南亚 15 语种医疗导诊（配套零鉴权只读 MCP 与 60 款浏览器本地计算器；仅供教育参考）。",
+              "description_en": "Structured lab-result interpretation, evidence-based medical Q&A, nutrition planning, maternal/family wellness, and 15-language SEA health navigation paired with a zero-auth read-only MCP server and 60 browser-private calculators (educational reference only).",
+              "sources": [
+                {
+                  "name": "healthvietnam",
+                  "url": "https://github.com/healthvietnam/healthvietnam.com",
+                  "stars": 7,
+                  "last_commit": "2026-12-23",
+                  "type": "multi-skill-suite",
+                  "author": "healthvietnam",
+                  "repo": "healthvietnam.com",
+                  "default_branch": "main",
+                  "license": "CC-BY-4.0",
+                  "doc_path": "README.md",
+                  "install": {
+                    "command": "npx skills add healthvietnam/healthvietnam.com",
+                    "kind": "multi-skill-suite",
+                    "alt": "git clone https://github.com/healthvietnam/healthvietnam.com ~/.claude/skills/healthvietnam.com"
+                  }
+                }
+              ],
+              "use_case": "",
+              "use_case_en": "",
+              "personas": [],
+              "when_to_use": "",
+              "when_to_use_en": "",
+              "py": "lin chuang can kao  /  jian yan jie du  /  duo yu dao zhen  lab-result-interpreter medical-qa-research nutrition-and-diet-planner maternal-and-family-wellness sea-multilingual-health-navigator "
             }
           ]
         },
@@ -27199,6 +27238,32 @@
         "alt": "git clone https://github.com/callstackincubator/agent-skills ~/.claude/skills/agent-skills"
       },
       "skill_docs": null,
+      "skill_licenses": null
+    },
+    "healthvietnam": {
+      "url": "https://github.com/healthvietnam/healthvietnam.com",
+      "description": "Health Vietnam 临床与健康参考 Agent Skill 集（检验解读、循证医学问答、营养膳食、母婴家庭健康、东南亚多语导诊；仅供教育参考，禁止发送 PHI）。",
+      "description_en": "Health Vietnam clinical and wellness Agent Skills (lab-result interpretation, medical Q&A research, nutrition planning, maternal/family wellness, SEA multilingual navigation; educational reference only, never send PHI).",
+      "stars": 7,
+      "last_commit": "2026-12-23",
+      "type": "multi-skill-suite",
+      "author": "healthvietnam",
+      "repo": "healthvietnam.com",
+      "default_branch": "main",
+      "license": "CC-BY-4.0",
+      "doc_path": "README.md",
+      "install": {
+        "command": "npx skills add healthvietnam/healthvietnam.com",
+        "kind": "multi-skill-suite",
+        "alt": "git clone https://github.com/healthvietnam/healthvietnam.com ~/.claude/skills/healthvietnam.com"
+      },
+      "skill_docs": {
+        "lab-result-interpreter": "skills/lab-result-interpreter/SKILL.md",
+        "maternal-and-family-wellness": "skills/maternal-and-family-wellness/SKILL.md",
+        "medical-qa-research": "skills/medical-qa-research/SKILL.md",
+        "nutrition-and-diet-planner": "skills/nutrition-and-diet-planner/SKILL.md",
+        "sea-multilingual-health-navigator": "skills/sea-multilingual-health-navigator/SKILL.md"
+      },
       "skill_licenses": null
     }
   }
